@@ -1,0 +1,12 @@
+# Rohdaten bleiben lokal
+data/raw/
+
+# Football-Manager-Spielstände
+*.fm
+
+# Python
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store
